@@ -2,8 +2,8 @@
 
 ### EDIT BELOW
 
-Name: Nathan Greenfield
+Name: Oscar Urquieta
 
-Email: greenfield_nathan@smc.edu
+Email: Urquieta_oscar01@student.smc.edu
 
-Platform: PC
+Platform: MAC
